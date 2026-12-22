@@ -423,7 +423,7 @@ export function parseMessageFallback(rawMessage: string): ParsedMessage {
   return validateParsedOutput({ unavailable, clarification: null }, "fallback", rawMessage);
 }
 
-export const GEMINI_SYSTEM_PROMPT = `You are a strict message parser for ClassRescue, a college timetable disruption tool.
+export const GEMINI_SYSTEM_PROMPT = `You are a strict message parser for EduCare, a college timetable disruption tool.
 Your ONLY job is to extract structured unavailability data from English, Hinglish, or Marathi messages.
 Do NOT make scheduling decisions. Do NOT guess names or times.
 

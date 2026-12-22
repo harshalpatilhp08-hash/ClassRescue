@@ -1,8 +1,8 @@
-# ClassRescue
+# EduCare
 
 > **AI understands, code verifies.**
 
-ClassRescue is a college timetable disruption rescue control room built for live demos. It handles sudden teacher absences and room/lab outages with **zero hallucinations and zero double-bookings**.
+EduCare is a college timetable disruption rescue control room built for live demos. It handles sudden teacher absences and room/lab outages with **zero hallucinations and zero double-bookings**.
 
 ## Core Principle: AI Understands, Code Verifies
 

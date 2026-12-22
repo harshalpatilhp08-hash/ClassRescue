@@ -600,7 +600,7 @@ export function buildStudentNotice(
   changes: FixChange[],
   unfixable: UnfixableClass[]
 ): string {
-  const lines: string[] = ["📢 Timetable Update (ClassRescue)"];
+  const lines: string[] = ["📢 Timetable Update (EduCare)"];
 
   for (const ch of changes) {
     const parts: string[] = [];

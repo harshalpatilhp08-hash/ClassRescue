@@ -29,7 +29,7 @@ import { ResultPanel } from "./ResultPanel";
 import { StressTestModal } from "./StressTestModal";
 import { TimetableGrid } from "./TimetableGrid";
 
-const STORAGE_KEY = "classrescue_state_v1";
+const STORAGE_KEY = "educare_state_v1";
 
 interface PersistedState {
   timetable: TimetableClass[];
@@ -339,11 +339,11 @@ export function ClassRescueApp() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500 text-lg font-black text-slate-950 shadow-lg shadow-emerald-500/20">
-              CR
+              EC
             </div>
             <div>
               <h1 className="text-lg font-extrabold tracking-tight text-white sm:text-xl">
-                ClassRescue
+                EduCare
               </h1>
               <p className="text-xs font-medium text-emerald-400">
                 AI understands, code verifies

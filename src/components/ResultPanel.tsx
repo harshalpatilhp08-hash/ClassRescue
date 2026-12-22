@@ -73,7 +73,7 @@ export function ResultPanel({
           {result.clarification}
         </p>
         <p className="mt-2 text-xs text-amber-300/80">
-          No changes were made. ClassRescue never guesses unknown names or unclear times.
+          No changes were made. EduCare never guesses unknown names or unclear times.
         </p>
       </div>
     );

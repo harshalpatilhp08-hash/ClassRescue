@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ClassRescue — AI understands, code verifies",
+  title: "EduCare — AI understands, code verifies",
   description:
     "Deterministic college timetable disruption rescue tool powered by strict TypeScript backtracking and clash validation.",
 };
